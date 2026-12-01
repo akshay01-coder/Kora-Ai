@@ -45,7 +45,7 @@
 // }
 
 
-const RAW_API_URL = import.meta.env.VITE_API_URL || '';
+const RAW_API_URL = import.meta.env.VITE_API_URL || 'https://kora-ai-fmq2.onrender.com';
 const CLEAN_API_URL = RAW_API_URL.replace(/\/+$/, '');
 const API_BASE = CLEAN_API_URL
   ? (CLEAN_API_URL.endsWith('/api') ? CLEAN_API_URL : `${CLEAN_API_URL}/api`)
